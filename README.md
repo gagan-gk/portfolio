@@ -140,7 +140,7 @@ https://gagan-gk.github.io/Portfolio/
 ## Clone Repository
 
 ```bash
-git clone https://github.com/your-username/repository-name.git
+git clone https://github.com/gagan-gk/Portfolio
 ```
 
 ## Open Folder
